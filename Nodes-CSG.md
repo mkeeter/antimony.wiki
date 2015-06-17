@@ -30,6 +30,7 @@ Offset
 
 Shell
 -----
+Creates a hollowed out feature on the part with a certain thickness 's'
 
 Union
 -----
