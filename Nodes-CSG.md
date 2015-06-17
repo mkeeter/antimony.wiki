@@ -27,6 +27,7 @@ Morph
 
 Offset
 ------
+Scales the object in ?percentages? Where 0 is no scaling factor. The negative sign makes the object scale down. 
 
 Shell
 -----
