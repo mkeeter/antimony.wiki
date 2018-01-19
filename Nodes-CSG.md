@@ -1,6 +1,6 @@
 Blend
 -----
-XXX: Similar to union?
+Blend does an attempted parametric style shape blend or interpolation between the two inputs. Experiment with scale and distance between input objects to fine tune results.
 
 Clearance
 ---------
