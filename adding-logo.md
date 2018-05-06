@@ -1,1 +1,0 @@
-Hello, is it possible to add logos to designs in Antimony? If yes, is there an example say from a .png or .svg file.
